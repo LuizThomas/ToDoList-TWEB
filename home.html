@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ToDoList</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 class="nome1"><b>ToDoList</b></h1>
+    <h1 class="nome2">Bom dia, <b>Luiz Thomas👋</b></h1>
+  </header>
+
+  <main>
+    <section class="adicionar-container">
+      <h1 class="nome3"><b>Adicionar tarefas</b></h1>
+      <div class="input-area">
+        <input type="text" id="tarefaInput" placeholder="Nome da tarefa">
+        <button id="adicionarBtn">Adicionar</button>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="tarefas-container">
+      <div class="titulo-area">
+        <h1 class="nome4"><b>Minhas tarefas</b></h1>
+        <p class="concluidas"><span id="concluidasCount">0</span> de <span id="totalCount">0</span> <b class="verde">concluídas</b></p>
+      </div>
+      <p class="mensagem">Veja todas as suas tarefas criadas na plataforma:</p>
+
+      <div id="listaTarefas" class="lista-tarefas">
+        <p class="sem-tarefas">😕 Nenhum registro encontrado!</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
